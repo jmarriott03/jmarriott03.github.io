@@ -121,19 +121,6 @@ outline-offset: 3px;
 	border-radius: 0.5em;
 	object-fit: cover;
 }
-/* Event status is text as well as a visual treatment */
-.content-list__status {
-	display: inline-block;
-	padding: 0.1em 0.45em;
-	border: 1px solid currentColor;
-	border-radius: 0.2em;
-	color: var(--color-text, var(--black));
-	font-size: 0.875em;
-	font-weight: 600;
-}
-.content-list__status[hidden] {
-	display: none;
-}
 /* Existing framework icon font examples */
 .icon-big-2 {
 	font-size: 2em;
@@ -168,7 +155,6 @@ height: 3em;
 }
 /* Contact details */
 .contact-details {
-	max-width: 40rem;
 	padding: 1em;
 	border: 2px solid var(--lgrey);
 	border-radius: 0.5em;
@@ -187,13 +173,13 @@ height: 3em;
 .contact-details__list li {
 	margin: 0;
 }
-/* Quotation */
+/* Quote */
 .quote {
-	max-width: 50rem;
 	margin: 0;
-	padding: 1.5em;
-	border-inline-start: 0.5em solid hsl(var(--bg-color-medium, 0 0% 80%));
-	background: var(--bg-color-light, var(--lgrey));
+	padding: 1em;
+	border-inline-start: 0.5em solid var(--mgrey);
+	background: var(--lgrey);
+	border-radius: 0.5em;
 }
 .quote::before {
 	content: "\275d";
@@ -210,6 +196,10 @@ height: 3em;
 }
 .quote figcaption {
 	margin-block-start: 1em;
+}
+.callout {
+	border-inline-start: 0.5em solid var(--mgrey);
+	background-color: var(--lgrey)
 }
 /* Search form */
 .search-form {
@@ -247,6 +237,11 @@ padding: 2em 1em;
 }
 .section h1, .section h2, .section h3, .section h4, .section h5, .section h6, .section p {
 	margin: 0;
+}
+.group {
+	display: flex;
+	flex-direction: column;
+	gap: 1em;
 }
 </style>
 </head>
@@ -292,7 +287,7 @@ padding: 2em 1em;
     </ul>
     <h2>Contact details</h2>
     <p>Contact information is grouped semantically, with the address element reserved for the contact details of the organisation or person.</p>
-    <div class="contact-details">
+    <div class="contact-details w-fit-content">
       <h3>Faculty enquiries</h3>
       <address>
       <ul class="contact-details__list">
@@ -307,12 +302,19 @@ padding: 2em 1em;
     </div>
     <h2>Quote</h2>
     <p>This example uses blockquote for the quoted text and figcaption for its attribution. The attribution is kept outside the blockquote.</p>
-    <figure class="quote">
+    <figure class="quote w-fit-content">
       <blockquote>
         <p>Studying here has given me the confidence to explore new ideas, work with others and develop my own approach.</p>
       </blockquote>
       <figcaption>Alex Morgan, BA (Hons) Photography graduate (example attribution)</figcaption>
     </figure>
+    <h2>Callout</h2>
+    <p>A callout highlights useful information that supports the surrounding content. It can contain guidance, reminders, key facts or a related action; it is not a quotation.</p>
+    <div class="callout border-0-5 p-1 rounded-0-5 w-fit-content group">
+      <h3>Need help choosing a course?</h3>
+      <p>Our admissions team can help you explore your options and understand the application process.</p>
+      <p><a href="#">Contact our admissions team</a></p>
+    </div>
     <h2>Search bar</h2>
     <p>The search control is a real search form, with a visible label and a submit button. Update the action to the search results URL used by the site.</p>
     <form class="search-form" action="/search/" method="get" role="search">
@@ -471,7 +473,7 @@ padding: 2em 1em;
           <h3 class="content-list__title"><a href="#">Open research seminar</a></h3>
           <div class="content-list__meta">
             <time datetime="2026-11-17T12:00">17 November 2026, 12:00&ndash;14:00</time>
-            <span>Seminar</span> <span class="content-list__status" data-event-status hidden>Happening now</span> </div>
+            <span>Seminar</span> </div>
         </div>
       </li>
       <li data-event-end="2026-11-20T20:00" data-event-start="2026-11-20T18:00">
@@ -479,7 +481,7 @@ padding: 2em 1em;
           <h3 class="content-list__title"><a href="#">University public lecture</a></h3>
           <div class="content-list__meta">
             <time datetime="2026-11-20T18:00">20 November 2026, 18:00&ndash;20:00</time>
-            <span>Public lecture</span> <span class="content-list__status" data-event-status hidden>Happening now</span> </div>
+            <span>Public lecture</span> </div>
         </div>
       </li>
       <li data-event-end="2026-11-24T12:30" data-event-start="2026-11-24T10:00">
@@ -487,7 +489,7 @@ padding: 2em 1em;
           <h3 class="content-list__title"><a href="#">Applicant experience morning</a></h3>
           <div class="content-list__meta">
             <time datetime="2026-11-24T10:00">24 November 2026, 10:00&ndash;12:30</time>
-            <span>Open day</span> <span class="content-list__status" data-event-status hidden>Happening now</span> </div>
+            <span>Open day</span> </div>
         </div>
       </li>
     </ul>
@@ -498,7 +500,7 @@ padding: 2em 1em;
           <h3 class="content-list__title"><a href="#">Open research seminar</a></h3>
           <div class="content-list__meta">
             <time datetime="2026-11-17T12:00">17 November 2026, 12:00&ndash;14:00</time>
-            <span>Seminar</span> <span class="content-list__status" data-event-status hidden>Happening now</span> </div>
+            <span>Seminar</span> </div>
         </div>
         <img alt="" class="content-list__image" height="720" src="images/1280x720placeholder-mgrey.gif" width="1280"> </li>
       <li data-event-end="2026-11-20T20:00" data-event-start="2026-11-20T18:00">
@@ -506,7 +508,7 @@ padding: 2em 1em;
           <h3 class="content-list__title"><a href="#">University public lecture</a></h3>
           <div class="content-list__meta">
             <time datetime="2026-11-20T18:00">20 November 2026, 18:00&ndash;20:00</time>
-            <span>Public lecture</span> <span class="content-list__status" data-event-status hidden>Happening now</span> </div>
+            <span>Public lecture</span> </div>
         </div>
         <img alt="" class="content-list__image" height="720" src="images/1280x720placeholder-mgrey.gif" width="1280"> </li>
       <li data-event-end="2026-11-24T12:30" data-event-start="2026-11-24T10:00">
@@ -514,7 +516,7 @@ padding: 2em 1em;
           <h3 class="content-list__title"><a href="#">Applicant experience morning</a></h3>
           <div class="content-list__meta">
             <time datetime="2026-11-24T10:00">24 November 2026, 10:00&ndash;12:30</time>
-            <span>Open day</span> <span class="content-list__status" data-event-status hidden>Happening now</span> </div>
+            <span>Open day</span> </div>
         </div>
         <img alt="" class="content-list__image" height="720" src="images/720x720placeholder-mgrey.gif" width="720"> </li>
     </ul>
@@ -597,37 +599,5 @@ padding: 2em 1em;
     </ul>
   </div>
 </main>
-<script>
-/*
- * Demonstration behaviour: reveal the status only while the current local
- * time falls between the event's start and end. In the CMS, this calculation
- * should ideally be performed by the event data/service so the status is
- * available without client-side JavaScript.
- */
-(function () {
-	"use strict";
-
-	function updateEventStatuses() {
-		var now = new Date();
-
-		document.querySelectorAll("[data-event-start][data-event-end]").forEach(function (eventItem) {
-			var start = new Date(eventItem.getAttribute("data-event-start"));
-			var end = new Date(eventItem.getAttribute("data-event-end"));
-			var isHappening = !Number.isNaN(start.getTime()) &&
-				!Number.isNaN(end.getTime()) &&
-				now >= start &&
-				now < end;
-
-			var status = eventItem.querySelector("[data-event-status]");
-			if (status) {
-				status.hidden = !isHappening;
-			}
-		});
-	}
-
-	updateEventStatuses();
-	window.setInterval(updateEventStatuses, 60000);
-}());
-</script>
 </body>
 </html>
