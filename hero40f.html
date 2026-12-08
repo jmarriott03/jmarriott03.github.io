@@ -15,47 +15,58 @@
 	outline-offset: -1px;
 }
 */
+/* Spacing tokens */
+:root {
+--gap-section: 2em;
+--gap-group: 1em;
+--gap-stack: 0.5em;
+}
+/* Vertical rhythm: these utilities control gap, not padding */
 .section {
 	display: flex;
 	flex-direction: column;
-	gap: 2em;
-	padding: 2em;
-@media (width <= 40em) {
-padding: 2em 1em;
-}
+	gap: var(--gap-section);
 }
 .group {
 	display: flex;
 	flex-direction: column;
-	gap: 1em;
+	gap: var(--gap-group);
+}
+.stack {
+	display: flex;
+	flex-direction: column;
+	gap: var(--gap-stack);
+}
+/* Remove default element margins inside spacing utilities.
+   The gap utilities are responsible for the spacing instead. */
+.section > *, .group > *, .stack > * {
+	margin: 0;
+}
+/* Card layout */
+.card {
+	max-width: 37.5em;
 }
 .card > div {
 	display: flex;
 	flex-direction: column;
-	gap: 1em;
-}
-.card {
-	max-width: 37.5em;
+	gap: var(--gap-group);
 }
 .card h2, .card h3, .card p, .card img {
 	margin: 0;
 }
-.section h1, .section h2, .section h3, .section h4, .section h5, .section h6, .section p {
-	margin: 0;
-}
-hr {
-	border: none;
-	border-top: 2px solid var(--lgrey);
-	margin: 0;
-}
+/* Hero layout */
 .layout-67-33 {
 	display: grid;
 	grid-template-columns: 2fr 1fr;
 	gap: 2em;
+}
 @media (width <= 60em) {
+.layout-67-33 {
 grid-template-columns: 1fr 1fr;
 }
+}
 @media (width <= 40em) {
+.layout-67-33 {
 grid-template-columns: 1fr;
 }
 }
@@ -73,9 +84,16 @@ grid-template-columns: 1fr;
 	border-bottom: none;
 	padding-bottom: 0;
 }
+/* Images and captions */
 .logo {
 	height: 2em;
 	vertical-align: middle;
+}
+figure {
+	height: 100%;
+	width: 100%;
+	margin: 0;
+	position: relative;
 }
 figcaption {
 	position: absolute;
@@ -91,35 +109,38 @@ figcaption a {
 	color: var(--white);
 	text-decoration: underline;
 }
-figure {
-	height: 100%;
-	width: 100%;
-	margin: 0;
-	position: relative;
-}
 hr {
 	border: none;
 	border-top: 2px solid var(--lgrey);
-	margin: 2em 0 0 0;
+	margin: 0;
 }
+
+/* Example of a local spacing adjustment for a particular visual */
 @media (width > 60em) {
 .gap-resize {
 gap: 1.25em;
 }
 }
+.p-responsive-section {
+	padding: 2em;
+@media (width <= 40em) {
+padding: 2em 1em;
+}
+}
 </style>
 </head>
-<body data-theme="bondi-blue">
+<body data-theme="mono">
 <main>
-  <div class="section w-80">
-    <h1>hero40f</h1>
+  <div class="section p-responsive-section w-80">
+    <h1>Hero examples</h1>
     <h2>rounded-responsive</h2>
     <div class="logo"><img src="images/uoplogo.svg" alt="" class="logo"></div>
+    <div><a href="#">Home</a> <span class="iconfont" aria-hidden="true">N</span> <strong>Research and expertise</strong></div>
     <div class="hero-2col layout-33-67 bg-color-dark rounded-responsive">
-      <div class="left-column p-responsive section text-resize">
+      <div class="left-column p-responsive text-resize">
         <div class="centered group">
           <h2>Research and expertise</h2>
-          <p>Find out about our internationally renowed research and expertise at the University of Plymouth</p>
+          <p>Find out about our internationally renowned research and expertise at the University of Plymouth.</p>
         </div>
       </div>
       <div class="right-column">
@@ -130,14 +151,15 @@ gap: 1.25em;
     </div>
   </div>
   <hr>
-  <div class="section w-80">
+  <div class="section p-responsive-section w-80">
     <h2>rounded-2</h2>
     <div class="logo"><img src="images/uoplogo.svg" alt="" class="logo"></div>
+    <div><a href="#">Home</a> <span class="iconfont" aria-hidden="true">N</span> <strong>Research and expertise</strong></div>
     <div class="hero-2col layout-33-67 bg-color-dark rounded-2">
-      <div class="left-column p-responsive section text-resize">
+      <div class="left-column p-responsive text-resize">
         <div class="centered group">
           <h2>Research and expertise</h2>
-          <p>Find out about our internationally renowed research and expertise at the University of Plymouth</p>
+          <p>Find out about our internationally renowned research and expertise at the University of Plymouth.</p>
         </div>
       </div>
       <div class="right-column">
@@ -148,14 +170,15 @@ gap: 1.25em;
     </div>
   </div>
   <hr>
-  <div class="section w-80">
+  <div class="section p-responsive-section w-80">
     <h2>rounded-1</h2>
     <div class="logo"><img src="images/uoplogo.svg" alt="" class="logo"></div>
+    <div><a href="#">Home</a> <span class="iconfont" aria-hidden="true">N</span> <strong>Research and expertise</strong></div>
     <div class="hero-2col layout-33-67 bg-color-dark rounded-1">
-      <div class="left-column p-responsive section text-resize">
+      <div class="left-column p-responsive text-resize">
         <div class="centered group">
           <h2>Research and expertise</h2>
-          <p>Find out about our internationally renowed research and expertise at the University of Plymouth</p>
+          <p>Find out about our internationally renowned research and expertise at the University of Plymouth.</p>
         </div>
       </div>
       <div class="right-column">
@@ -166,14 +189,15 @@ gap: 1.25em;
     </div>
   </div>
   <hr>
-  <div class="section w-80">
+  <div class="section p-responsive-section w-80">
     <h2>rounded-0-5</h2>
     <div class="logo"><img src="images/uoplogo.svg" alt="" class="logo"></div>
+    <div><a href="#">Home</a> <span class="iconfont" aria-hidden="true">N</span> <strong>Research and expertise</strong></div>
     <div class="hero-2col layout-33-67 bg-color-dark rounded-0-5">
-      <div class="left-column p-responsive section text-resize">
+      <div class="left-column p-responsive text-resize">
         <div class="centered group">
           <h2>Research and expertise</h2>
-          <p>Find out about our internationally renowed research and expertise at the University of Plymouth</p>
+          <p>Find out about our internationally renowned research and expertise at the University of Plymouth.</p>
         </div>
       </div>
       <div class="right-column">
@@ -184,14 +208,15 @@ gap: 1.25em;
     </div>
   </div>
   <hr>
-  <div class="section w-80">
+  <div class="section p-responsive-section w-80">
     <h2>rounded-0-25</h2>
     <div class="logo"><img src="images/uoplogo.svg" alt="" class="logo"></div>
+    <div><a href="#">Home</a> <span class="iconfont" aria-hidden="true">N</span> <strong>Research and expertise</strong></div>
     <div class="hero-2col layout-33-67 bg-color-dark rounded-0-25">
-      <div class="left-column p-responsive section text-resize">
+      <div class="left-column p-responsive text-resize">
         <div class="centered group">
           <h2>Research and expertise</h2>
-          <p>Find out about our internationally renowed research and expertise at the University of Plymouth</p>
+          <p>Find out about our internationally renowned research and expertise at the University of Plymouth.</p>
         </div>
       </div>
       <div class="right-column">
