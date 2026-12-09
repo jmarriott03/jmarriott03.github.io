@@ -565,6 +565,34 @@ footer.site-footer {
 	margin-top: 1.25rem;
 	color: var(--ink-soft);
 }
+/* ---------- Qualifications ---------- */
+.quals-list {
+	list-style: none;
+	margin: 2rem 0 0;
+	padding: 0;
+	max-width: 42rem;
+	border-top: 1px solid var(--panel-line);
+}
+.quals-list li {
+	display: flex;
+	flex-direction: column;
+	gap: 0.25rem;
+	padding: 1rem 0;
+	border-bottom: 1px solid var(--panel-line);
+}
+.qual-name {
+	font-family: 'Fraunces', Georgia, serif;
+	font-size: 1.15rem;
+	color: var(--moss-deep);
+}
+.qual-body {
+	color: var(--ink-soft);
+}
+/* ---------- Footer contact ---------- */
+.footer-contact {
+	margin-top: 0.75rem;
+	color: var(--ink-soft);
+}
 </style>
 </head>
 <body>
@@ -577,6 +605,7 @@ footer.site-footer {
         <li><a href="#about">About</a></li>
         <li><a href="#services">Treatments &amp; training</a></li>
         <li><a href="#prices">Prices</a></li>
+        <li><a href="#qualifications">Qualifications</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -643,7 +672,7 @@ footer.site-footer {
       <h2 id="story-heading" class="eyebrow-free-heading">A lifetime of movement, challenges, and learning</h2>
       <p class="measure">My relationship with movement began long before I ever considered it as a career. Growing up in Berkshire, I was rarely far from a sports field — athletics, football, netball, gymnastics, games with friends. In my twenties I discovered the gym, and bodybuilding became a huge part of my life for sixteen years: competition, unexpected opportunities, setbacks, and a great deal learned about the physical and psychological sides of performance.</p>
       <p class="measure" style="margin-top:1.1em;">One highlight was becoming Ladies Heavyweight British Bodybuilding Champion for two consecutive years — though the title was only one part of the journey.</p>
-      <p class="measure" style="margin-top:1.1em;">Following my competitive career, I was given the opportunity to own a gym in Exeter, and the city became my home. Running the gym gave me another perspective on health and fitness — I was surrounded by people with different bodies, abilities, motivations, and reasons for wanting to feel healthier. That experience still shapes the way I work today.</p>
+      <p class="measure" style="margin-top:1.1em;">Following my competitive career, I was given the opportunity to invest in and part-own a gym in Exeter, and the city became my home. Running the gym gave me another perspective on health and fitness — I was surrounded by people with different bodies, abilities, motivations, and reasons for wanting to feel healthier. That experience still shapes the way I work today.</p>
       <p class="measure" style="margin-top:2rem;">Massage therapy, exercise referral, coaching and teaching may look like different areas of work, but they are connected by the same philosophy: understand the individual, work with the person and not just the symptom, educate where possible, recognise limitations and keep learning. Making every day a school day.</p>
       <p class="measure" style="margin-top:2.25rem;"><strong>You might come to me for:</strong></p>
       <ul class="needs-list measure" style="margin-top:0.75rem;">
@@ -740,6 +769,16 @@ footer.site-footer {
       <p class="prices-note measure">Personal training packages are available on request.</p>
     </div>
   </section>
+  <section id="qualifications" aria-labelledby="quals-heading">
+    <div class="wrap">
+      <h2 id="quals-heading" class="eyebrow-free-heading">Qualifications</h2>
+      <ul class="quals-list">
+        <li><span class="qual-name">Complete Bodyworker and Remedial Massage Therapist</span> <span class="qual-body">BCMA (British Complementary Medicine Association)</span></li>
+        <li><span class="qual-name">Level 3 Personal Trainer</span> <span class="qual-body">WABBA (World Amateur Body Building Association)</span></li>
+        <li><span class="qual-name">Pre/Post Natal Wellness Practitioner</span> <span class="qual-body">Burrell Education</span></li>
+      </ul>
+    </div>
+  </section>
   <section aria-labelledby="philosophy-heading" class="philosophy-section">
     <div class="philosophy-image"> <img src="images/pat3.jpg" alt="Patricia standing on a beach at sunrise, arms raised, facing the sea"> </div>
     <div class="wrap philosophy-copy">
@@ -754,11 +793,12 @@ footer.site-footer {
     <div class="footer-top">
       <div> <img src="images/phew260907.svg" alt="PHEW — Physical Health &amp; Emotional Wellbeing" style="width:20em;height:auto;display:block;margin-bottom:0.75rem;">
         <p class="footer-tagline">Massage therapy · Exercise referral / personal training · Wellness coaching · Massage therapy tuition</p>
+        <p class="footer-contact">Email <a href="mailto:info@phew4u.co.uk">info@phew4u.co.uk</a> &middot; <a href="https://www.facebook.com/phewhealth">PHEW on Facebook</a><br>I aim to reply to enquiries within 24 hours.</p>
       </div>
       <div class="cta-row"> <a class="btn btn-primary" href="tel:07930258747">Call 07930 258747 for a free 15-minute discovery call</a> <a class="btn btn-secondary" href="#services">Explore treatments</a> <a class="btn btn-secondary" href="https://www.schoolofbodywork.com">Massage therapy tuition</a> </div>
     </div>
     <div class="affiliations">
-      <p class="affiliations-label" id="affiliations-label">Professional memberships &amp; training</p>
+      <p class="affiliations-label" id="affiliations-label">Qualifications &amp; training</p>
       <ul aria-labelledby="affiliations-label">
         <li>
           <a href="https://www.bcma.co.uk" class="affiliation-link">
