@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="description" content="Author: Jamie Marriott">
+<meta name="viewport" content="width=device-width, minimum-scale=1, initial-scale=1">
+<link rel="stylesheet" href="css2/plymouth_reset.css">
+<link rel="stylesheet" href="css2/plymouth_framework.css">
+<link rel="stylesheet" href="css2/plymouth_theme.css">
+<title>University of Plymouth</title>
+<style>
+* {
+	outline: 1px dotted red;
+	outline-offset: -1px;
+}
+.btn-on-dark {
+--btn-primary: var(--white);
+--btn-primary-hov: var(--lgrey);
+--btn-secondary: transparent;
+--btn-secondary-hov: var(--white);
+}
+.btn-on-dark .btn-primary {
+	color: var(--black);
+}
+.btn-on-dark .btn-secondary {
+	color: var(--white);
+	border: 2px solid var(--white);
+}
+.btn-on-dark .btn-secondary:hover, .btn-on-dark .btn-secondary:focus-visible {
+color: var(--black);
+}
+</style>
+</head>
+<body>
+<main>
+  <div class="w-60 p-responsive">
+    <h1>button9</h1>
+    <div class="bck-black rounded-1 p-responsive btn-on-dark">
+      <h2 class="white-text">Dark background</h2>
+      <p class="white-text">Primary, secondary and tertiary treatments.</p>
+      <div class="flex flex-wrap items-center gap-1">
+        <button class="btn btn-primary"> <span class="iconfont" aria-hidden="true">/</span>Primary </button>
+        <button class="btn btn-secondary"> <span class="iconfont" aria-hidden="true">0</span>Secondary </button>
+        <a href="#" class="white-text">Tertiary</a> </div>
+    </div>
+  </div>
+</main>
+</body>
+</html>
