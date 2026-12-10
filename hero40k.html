@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="description" content="Author: Jamie Marriott">
+<meta name="viewport" content="width=device-width, minimum-scale=1, initial-scale=1">
+<link rel="stylesheet" href="css2/plymouth_reset.css">
+<link rel="stylesheet" href="css2/plymouth_framework.css">
+<link rel="stylesheet" href="css2/plymouth_theme.css">
+<title>University of Plymouth</title>
+<style>
+* {
+	outline: 1px dotted red;
+	outline-offset: -1px;
+}
+/* Spacing tokens */
+:root {
+--gap-section: 2em;
+--gap-group: 1em;
+--gap-stack: 0.5em;
+}
+/* Vertical rhythm: these utilities control gap, not padding */
+.section {
+	display: flex;
+	flex-direction: column;
+	gap: var(--gap-section);
+}
+.group {
+	display: flex;
+	flex-direction: column;
+	gap: var(--gap-group);
+}
+.stack {
+	display: flex;
+	flex-direction: column;
+	gap: var(--gap-stack);
+}
+/* Remove default element margins inside spacing utilities.
+   The gap utilities are responsible for the spacing instead. */
+.section > *, .group > *, .stack > * {
+	margin: 0;
+}
+/* Card layout */
+.card {
+	max-width: 37.5em;
+}
+.card > div {
+	display: flex;
+	flex-direction: column;
+	gap: var(--gap-group);
+}
+.card h2, .card h3, .card p, .card img {
+	margin: 0;
+}
+.event-list {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	gap: 0;
+}
+.event-list li {
+	border-bottom: 2px solid var(--lgrey);
+	padding-bottom: 1em;
+}
+.event-list li:last-child {
+	border-bottom: none;
+	padding-bottom: 0;
+}
+/* Images and captions */
+.logo {
+	height: 2em;
+	vertical-align: middle;
+}
+figure {
+	height: 100%;
+	width: 100%;
+	margin: 0;
+	position: relative;
+}
+figcaption {
+	position: absolute;
+	bottom: 1em;
+	left: 1em;
+	background-color: rgba(0, 0, 0, 0.7);
+	color: var(--white);
+	padding: 0.5em;
+	font-size: 0.75em;
+	max-width: calc(100% - 2em);
+}
+figcaption a {
+	color: var(--white);
+	text-decoration: underline;
+}
+hr {
+	border: none;
+	border-top: 2px solid var(--lgrey);
+	margin: 0;
+}
+
+/* Example of a local spacing adjustment for a particular visual */
+@media (width > 60em) {
+.gap-resize {
+gap: 1.25em;
+}
+}
+.p-responsive-section {
+	padding: 2em;
+@media (width <= 40em) {
+padding: 2em 1em;
+}
+}
+.staff {
+	display: flex;
+	align-items: center;
+	gap: 1em;
+}
+.staff img {
+	flex: 0 0 4rem;
+	width: 4rem;
+	height: 4rem;
+	border-radius: 50%;
+	object-fit: cover;
+}
+.staff > div {
+	min-width: 0;
+}
+.staff h3, .staff p {
+	margin: 0;
+}
+/* Reset responsive text sizing */
+.text-reset h1, .text-reset h2, .text-reset h3, .text-reset h4, .text-reset p, .text-reset li, .text-reset .btn {
+	font-size: inherit;
+}
+</style>
+</head>
+<body data-theme="mono">
+<main>
+  <div class="section p-responsive-section w-80">
+    <h1>hero40k</h1>
+    <h2>p-responsive rounded-1 text-resize 33-67</h2>
+    <div><img src="images/uoplogo.svg" alt="" class="logo"></div>
+    <div><a href="#">Home</a> <span class="iconfont" aria-hidden="true">N</span> <a href="#">Press office</a> <span class="iconfont" aria-hidden="true">N</span> <strong>Unique combination of monitoring technologies put to the test in Plymouth</strong></div>
+    <div class="hero-2col layout-33-67 bg-color-dark rounded-1">
+      <div class="left-column p-responsive text-resize">
+        <div class="centered group">
+          <p>Press release</p>
+          <h2>Unique combination of monitoring technologies put to the test in Plymouth</h2>
+          <p>The University led a collaborative marine autonomy trial to advance understanding of the impacts of floating offshore wind deployments</p>
+          <p><strong>29 October 2026</strong></p>
+          <div class="staff text-reset"> <img alt="" src="images/640x640placeholder-mgrey.gif" width="160" height="160">
+            <div>
+              <h3><a href="#">Mr Alan Williams</a></h3>
+              <p>Media and Communications Manager<br>
+                Corporate Communications (Marketing and Communications)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="right-column">
+        <figure><img src="images/1280x720placeholder-mgrey.gif" width="1280" height="720" alt="" class="img-cover">
+          <figcaption class="rounded-0-5">Peter Miller, Plymouth Marine Laboratory</figcaption>
+        </figure>
+      </div>
+    </div>
+    <hr>
+    <h2>p-responsive rounded-1 text-resize 50-50</h2>
+    <div><img src="images/uoplogo.svg" alt="" class="logo"></div>
+    <div><a href="#">Home</a> <span class="iconfont" aria-hidden="true">N</span> <a href="#">Press office</a> <span class="iconfont" aria-hidden="true">N</span> <strong>Unique combination of monitoring technologies put to the test in Plymouth</strong></div>
+    <div class="hero-2col bg-color-dark rounded-1">
+      <div class="left-column p-responsive text-resize">
+        <div class="centered group">
+          <p>Press release</p>
+          <h2>Unique combination of monitoring technologies put to the test in Plymouth</h2>
+          <p>The University led a collaborative marine autonomy trial to advance understanding of the impacts of floating offshore wind deployments</p>
+          <p><strong>29 October 2026</strong></p>
+          <div class="staff text-reset"> <img alt="" src="images/640x640placeholder-mgrey.gif" width="160" height="160">
+            <div>
+              <h3><a href="#">Mr Alan Williams</a></h3>
+              <p>Media and Communications Manager<br>
+                Corporate Communications (Marketing and Communications)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="right-column">
+        <figure><img src="images/1280x720placeholder-mgrey.gif" width="1280" height="720" alt="" class="img-cover">
+          <figcaption class="rounded-0-5">Peter Miller, Plymouth Marine Laboratory</figcaption>
+        </figure>
+      </div>
+    </div>
+    <hr>
+    <h2>p-responsive rounded-1 text-resize 67-33</h2>
+    <div><img src="images/uoplogo.svg" alt="" class="logo"></div>
+    <div><a href="#">Home</a> <span class="iconfont" aria-hidden="true">N</span> <a href="#">Press office</a> <span class="iconfont" aria-hidden="true">N</span> <strong>Unique combination of monitoring technologies put to the test in Plymouth</strong></div>
+    <div class="hero-2col layout-67-33 bg-color-dark rounded-1">
+      <div class="left-column p-responsive text-resize">
+        <div class="centered group">
+          <p>Press release</p>
+          <h2>Unique combination of monitoring technologies put to the test in Plymouth</h2>
+          <p>The University led a collaborative marine autonomy trial to advance understanding of the impacts of floating offshore wind deployments</p>
+          <p><strong>29 October 2026</strong></p>
+          <div class="staff text-reset"> <img alt="" src="images/640x640placeholder-mgrey.gif" width="160" height="160">
+            <div>
+              <h3><a href="#">Mr Alan Williams</a></h3>
+              <p>Media and Communications Manager<br>
+                Corporate Communications (Marketing and Communications)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="right-column">
+        <figure><img src="images/1280x720placeholder-mgrey.gif" width="1280" height="720" alt="" class="img-cover">
+          <figcaption class="rounded-0-5">Peter Miller, Plymouth Marine Laboratory</figcaption>
+        </figure>
+      </div>
+    </div>
+    <hr>
+    <h2>p-responsive rounded-1 33-67</h2>
+    <div><img src="images/uoplogo.svg" alt="" class="logo"></div>
+    <div><a href="#">Home</a> <span class="iconfont" aria-hidden="true">N</span> <a href="#">Press office</a> <span class="iconfont" aria-hidden="true">N</span> <strong>Unique combination of monitoring technologies put to the test in Plymouth</strong></div>
+    <div class="hero-2col layout-33-67 bg-color-dark rounded-1">
+      <div class="left-column p-responsive">
+        <div class="centered group">
+          <p>Press release</p>
+          <h2>Unique combination of monitoring technologies put to the test in Plymouth</h2>
+          <p>The University led a collaborative marine autonomy trial to advance understanding of the impacts of floating offshore wind deployments</p>
+          <p><strong>29 October 2026</strong></p>
+          <div class="staff"> <img alt="" src="images/640x640placeholder-mgrey.gif" width="160" height="160">
+            <div>
+              <h3><a href="#">Mr Alan Williams</a></h3>
+              <p>Media and Communications Manager<br>
+                Corporate Communications (Marketing and Communications)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="right-column">
+        <figure><img src="images/1280x720placeholder-mgrey.gif" width="1280" height="720" alt="" class="img-cover">
+          <figcaption class="rounded-0-5">Peter Miller, Plymouth Marine Laboratory</figcaption>
+        </figure>
+      </div>
+    </div>
+    <hr>
+    <h2>p-responsive rounded-1 50-50</h2>
+    <div><img src="images/uoplogo.svg" alt="" class="logo"></div>
+    <div><a href="#">Home</a> <span class="iconfont" aria-hidden="true">N</span> <a href="#">Press office</a> <span class="iconfont" aria-hidden="true">N</span> <strong>Unique combination of monitoring technologies put to the test in Plymouth</strong></div>
+    <div class="hero-2col bg-color-dark rounded-1">
+      <div class="left-column p-responsive">
+        <div class="centered group">
+          <p>Press release</p>
+          <h2>Unique combination of monitoring technologies put to the test in Plymouth</h2>
+          <p>The University led a collaborative marine autonomy trial to advance understanding of the impacts of floating offshore wind deployments</p>
+          <p><strong>29 October 2026</strong></p>
+          <div class="staff"> <img alt="" src="images/640x640placeholder-mgrey.gif" width="160" height="160">
+            <div>
+              <h3><a href="#">Mr Alan Williams</a></h3>
+              <p>Media and Communications Manager<br>
+                Corporate Communications (Marketing and Communications)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="right-column">
+        <figure><img src="images/1280x720placeholder-mgrey.gif" width="1280" height="720" alt="" class="img-cover">
+          <figcaption class="rounded-0-5">Peter Miller, Plymouth Marine Laboratory</figcaption>
+        </figure>
+      </div>
+    </div>
+    <hr>
+    <h2>p-responsive rounded-1 text-resize 67-33</h2>
+    <div><img src="images/uoplogo.svg" alt="" class="logo"></div>
+    <div><a href="#">Home</a> <span class="iconfont" aria-hidden="true">N</span> <a href="#">Press office</a> <span class="iconfont" aria-hidden="true">N</span> <strong>Unique combination of monitoring technologies put to the test in Plymouth</strong></div>
+    <div class="hero-2col layout-67-33 bg-color-dark rounded-1">
+      <div class="left-column p-responsive">
+        <div class="centered group">
+          <p>Press release</p>
+          <h2>Unique combination of monitoring technologies put to the test in Plymouth</h2>
+          <p>The University led a collaborative marine autonomy trial to advance understanding of the impacts of floating offshore wind deployments</p>
+          <p><strong>29 October 2026</strong></p>
+          <div class="staff"> <img alt="" src="images/640x640placeholder-mgrey.gif" width="160" height="160">
+            <div>
+              <h3><a href="#">Mr Alan Williams</a></h3>
+              <p>Media and Communications Manager<br>
+                Corporate Communications (Marketing and Communications)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="right-column">
+        <figure><img src="images/1280x720placeholder-mgrey.gif" width="1280" height="720" alt="" class="img-cover">
+          <figcaption class="rounded-0-5">Peter Miller, Plymouth Marine Laboratory</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</main>
+</body>
+</html>
