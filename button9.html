@@ -9,9 +9,38 @@
 <link rel="stylesheet" href="css2/plymouth_theme.css">
 <title>University of Plymouth</title>
 <style>
+/*
 * {
 	outline: 1px dotted red;
 	outline-offset: -1px;
+}
+*/
+/* Spacing tokens */
+:root {
+--gap-section: 2em;
+--gap-group: 1em;
+--gap-stack: 0.5em;
+}
+/* Vertical rhythm: these utilities control gap, not padding */
+.section {
+	display: flex;
+	flex-direction: column;
+	gap: var(--gap-section);
+}
+.group {
+	display: flex;
+	flex-direction: column;
+	gap: var(--gap-group);
+}
+.stack {
+	display: flex;
+	flex-direction: column;
+	gap: var(--gap-stack);
+}
+/* Remove default element margins inside spacing utilities.
+   The gap utilities are responsible for the spacing instead. */
+.section > *, .group > *, .stack > * {
+	margin: 0;
 }
 .btn-on-dark {
 --btn-primary: var(--white);
@@ -35,7 +64,7 @@ color: var(--black);
 <main>
   <div class="w-60 p-responsive">
     <h1>button9</h1>
-    <div class="bck-black rounded-1 p-responsive btn-on-dark">
+    <div class="bck-black rounded-1 p-responsive btn-on-dark section">
       <h2 class="white-text">Dark background</h2>
       <p class="white-text">Primary, secondary and tertiary treatments.</p>
       <div class="flex flex-wrap items-center gap-1">
