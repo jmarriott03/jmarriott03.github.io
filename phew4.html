@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PHEW — Patricia Howe | Massage Therapy, Movement &amp; Exercise Referral, Exeter</title>
+<meta name="description" content="PHEW is Patricia Howe's health, movement and massage therapy practice in Exeter. Professional assessment, complementary therapy, movement and education, built around the individual.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+--ink: #202733;
+--ink-soft: #4d5666;
+--paper: #f3f0e7;
+--panel: #e7e2d2;
+--panel-line: #cfc7b0;
+--moss: #2f8b41;
+--moss-deep: #1f4d6e;
+--clay: #17693a;
+--clay-soft: #33669a;
+--focus: #1c5fae;
+--max: 68rem;
+--measure: 38rem;
+}
+* {
+	box-sizing: border-box;
+}
+html {
+	scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+html {
+	scroll-behavior: auto;
+}
+* {
+	animation-duration: 0.01ms !important;
+	animation-iteration-count: 1 !important;
+	transition-duration: 0.01ms !important;
+}
+}
+body {
+	margin: 0;
+	background: var(--paper);
+	color: var(--ink);
+	font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+	font-size: 1.0625rem;
+	line-height: 1.6;
+	-webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, .display {
+	font-family: 'Fraunces', Georgia, serif;
+	color: var(--moss-deep);
+	line-height: 1.08;
+	margin: 0;
+	font-weight: 500;
+}
+p {
+	margin: 0 0 1.1em;
+}
+p:last-child {
+	margin-bottom: 0;
+}
+a {
+	color: var(--clay);
+}
+a:focus-visible, button:focus-visible, summary:focus-visible {
+outline: 3px solid var(--focus);
+outline-offset: 3px;
+}
+.skip-link {
+	position: absolute;
+	left: -999px;
+	top: 0;
+	background: var(--moss-deep);
+	color: #fff;
+	padding: 0.75em 1.25em;
+	z-index: 100;
+	border-radius: 0 0 6px 0;
+}
+.skip-link:focus {
+	left: 0;
+}
+.wrap {
+	max-width: var(--max);
+	margin: 0 auto;
+	padding: 0 1.75rem;
+}
+.measure {
+	max-width: var(--measure);
+}
+/* ---------- Header ---------- */
+header.site-header {
+	padding: 1.5rem 0;
+	border-bottom: 1px solid var(--panel-line);
+}
+.site-header .wrap {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+}
+.wordmark {
+	display: flex;
+	align-items: center;
+}
+.wordmark img {
+	width: 20em;
+	height: auto;
+	display: block;
+}
+.site-header nav ul {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.85rem 1.5rem;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	font-size: 1rem;
+}
+.site-header nav a {
+	text-decoration: none;
+	color: var(--ink-soft);
+}
+.site-header nav a:hover {
+	color: var(--moss-deep);
+}
+
+@media (max-width: 560px) {
+.site-header .wrap {
+	flex-direction: column;
+	align-items: flex-start;
+}
+.site-header nav ul {
+	font-size: 1rem;
+	gap: 0.5rem 1.1rem;
+}
+}
+/* ---------- Hero ---------- */
+.hero {
+	padding: 4.5rem 0 3.5rem;
+	position: relative;
+	overflow: hidden;
+}
+.hero .wrap {
+	position: relative;
+}
+.hero-strapline {
+	font-size: 1.05rem;
+	color: var(--clay);
+	font-weight: 500;
+	margin-bottom: 1.25rem;
+	max-width: 30rem;
+}
+.hero h1 {
+	font-size: clamp(2.6rem, 5.5vw, 4.4rem);
+	max-width: 18ch;
+}
+.hero .lede {
+	margin-top: 1.75rem;
+	font-size: 1.2rem;
+	color: var(--ink-soft);
+	max-width: var(--measure);
+}
+.hero-content {
+	display: flex;
+	align-items: flex-start;
+	gap: 2.75rem;
+	flex-wrap: wrap;
+}
+.hero-text {
+	flex: 1 1 26rem;
+	min-width: 0;
+}
+.hero-photo {
+	flex: 0 0 auto;
+	width: 11.5rem;
+	height: 11.5rem;
+	border-radius: 50%;
+	overflow: hidden;
+	border: 4px solid var(--panel);
+	box-shadow: 0 10px 30px rgba(31, 77, 110, 0.18);
+}
+.hero-photo img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+
+@media (max-width: 620px) {
+.hero-photo {
+	width: 8rem;
+	height: 8rem;
+}
+}
+.hero-path {
+	position: absolute;
+	right: -4rem;
+	top: -2rem;
+	width: 22rem;
+	max-width: 40vw;
+	z-index: -1;
+	opacity: 0.9;
+}
+.cta-row {
+	margin-top: 2.25rem;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.9rem;
+}
+.btn {
+	display: inline-block;
+	text-decoration: none;
+	font-size: 1rem;
+	font-weight: 600;
+	padding: 0.85em 1.5em;
+	border-radius: 999px;
+	border: 1.5px solid transparent;
+	transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+.btn-primary {
+	background: var(--moss-deep);
+	color: #fdfcf8;
+}
+.btn-primary:hover {
+	background: var(--clay);
+}
+.btn-secondary {
+	background: transparent;
+	color: var(--moss-deep);
+	border-color: var(--panel-line);
+}
+.btn-secondary:hover {
+	border-color: var(--moss-deep);
+}
+/* ---------- Section rhythm ---------- */
+section {
+	padding: 4rem 0;
+}
+section + section {
+	border-top: 1px solid var(--panel-line);
+}
+.strip-banner {
+	line-height: 0;
+	border-top: 1px solid var(--panel-line);
+	border-bottom: 1px solid var(--panel-line);
+}
+.strip-banner img {
+	width: 100%;
+	height: auto;
+	display: block;
+}
+.eyebrow-free-heading {
+	font-size: clamp(1.9rem, 3.4vw, 2.6rem);
+	max-width: 22ch;
+	margin-bottom: 1.5rem;
+}
+.section-intro {
+	display: grid;
+	grid-template-columns: 1.1fr 1fr;
+	gap: 3rem;
+	align-items: start;
+}
+
+@media (max-width: 760px) {
+.section-intro {
+	grid-template-columns: 1fr;
+	gap: 1.5rem;
+}
+}
+.needs-list {
+	margin: 1.5rem 0 0;
+	padding: 0;
+	list-style: none;
+	display: grid;
+	gap: 0.55rem;
+}
+.needs-list li {
+	position: relative;
+	padding-left: 1.3rem;
+	color: var(--ink-soft);
+}
+.needs-list li::before {
+	content: "";
+	position: absolute;
+	left: 0;
+	top: 0.62em;
+	width: 6px;
+	height: 6px;
+	border-radius: 50%;
+	background: var(--clay-soft);
+}
+/* ---------- Approach band ---------- */
+.approach-band {
+	background: var(--moss-deep);
+	color: #ece7d8;
+}
+.approach-band h2 {
+	color: #f5f1e4;
+}
+.approach-grid {
+	margin-top: 2.25rem;
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 1px;
+	background: rgba(245, 241, 228, 0.18);
+	border: 1px solid rgba(245, 241, 228, 0.18);
+}
+
+@media (max-width: 760px) {
+.approach-grid {
+	grid-template-columns: 1fr 1fr;
+}
+}
+
+@media (max-width: 460px) {
+.approach-grid {
+	grid-template-columns: 1fr;
+}
+}
+.approach-item {
+	background: var(--moss-deep);
+	padding: 1.75rem 1.5rem;
+}
+.approach-item h3 {
+	color: #f5f1e4;
+	font-size: 1.15rem;
+	margin-bottom: 0.6rem;
+}
+.approach-item p {
+	color: #d6d1bf;
+	font-size: 1rem;
+}
+.approach-item a {
+	color: #f5f1e4;
+}
+.approach-item a:focus-visible {
+outline-color: #f5f1e4;
+}
+/* ---------- Story ---------- */
+.philosophy-lines {
+	margin: 1.75rem 0 0;
+	font-family: 'Fraunces', serif;
+	font-size: 1.3rem;
+	color: var(--moss-deep);
+	font-style: italic;
+	line-height: 1.6;
+}
+.philosophy-lines span {
+	display: block;
+}
+.philosophy-section {
+	padding: 0;
+	overflow: hidden;
+}
+.philosophy-image {
+	line-height: 0;
+	max-height: 34rem;
+	overflow: hidden;
+}
+.philosophy-image img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+.philosophy-copy {
+	padding: 3.5rem 1.75rem 4rem;
+}
+/* ---------- Services accordion ---------- */
+.services-list {
+	margin-top: 2rem;
+	border-top: 1px solid var(--panel-line);
+}
+details.service {
+	border-bottom: 1px solid var(--panel-line);
+}
+details.service summary {
+	list-style: none;
+	cursor: pointer;
+	padding: 1.5rem 0;
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 1.5rem;
+}
+details.service summary::-webkit-details-marker {
+display: none;
+}
+.service-heading {
+	display: flex;
+	flex-direction: column;
+	gap: 0.35rem;
+}
+.service-name {
+	font-family: 'Fraunces', serif;
+	font-size: 1.4rem;
+	color: var(--moss-deep);
+}
+.service-tag {
+	font-size: 1rem;
+	color: var(--ink-soft);
+	font-weight: 400;
+}
+.service-toggle {
+	flex-shrink: 0;
+	width: 2rem;
+	height: 2rem;
+	border-radius: 50%;
+	border: 1.5px solid var(--panel-line);
+	display: grid;
+	place-items: center;
+	position: relative;
+	transition: border-color 0.15s ease, transform 0.2s ease;
+}
+.service-toggle::before, .service-toggle::after {
+	content: "";
+	position: absolute;
+	background: var(--moss-deep);
+}
+.service-toggle::before {
+	width: 10px;
+	height: 1.5px;
+}
+.service-toggle::after {
+	width: 1.5px;
+	height: 10px;
+	transition: transform 0.2s ease;
+}
+details[open] .service-toggle::after {
+	transform: scaleY(0);
+}
+details[open] .service-toggle {
+	border-color: var(--moss-deep);
+}
+details.service summary:hover .service-toggle {
+	border-color: var(--clay);
+}
+.service-body {
+	padding: 0 0 1.75rem;
+	max-width: 42rem;
+	color: var(--ink-soft);
+}
+.service-body p + p {
+	margin-top: 0.9em;
+}
+.service-note {
+	margin-top: 1rem;
+	font-size: 1rem;
+	color: var(--clay);
+	font-weight: 500;
+}
+/* ---------- Who I work with ---------- */
+.collab-note {
+	margin-top: 1.75rem;
+	padding-top: 1.75rem;
+	border-top: 1px solid var(--panel-line);
+	color: var(--ink-soft);
+}
+/* ---------- Footer CTA ---------- */
+footer.site-footer {
+	background: var(--panel);
+	padding: 3.5rem 0 2.5rem;
+	border-top: 1px solid var(--panel-line);
+}
+.footer-top {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-end;
+	flex-wrap: wrap;
+	gap: 1.5rem;
+}
+.footer-tagline {
+	color: var(--ink-soft);
+	max-width: 28rem;
+}
+.footer-crumbs {
+	margin-top: 2.25rem;
+	padding-top: 1.5rem;
+	border-top: 1px solid var(--panel-line);
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 0.75rem;
+	font-size: 1rem;
+	color: var(--ink-soft);
+}
+.footer-crumbs a {
+	color: var(--ink-soft);
+}
+/* ---------- Footer affiliations ---------- */
+.affiliations {
+	margin-top: 2.25rem;
+	padding-top: 1.5rem;
+	border-top: 1px solid var(--panel-line);
+}
+.affiliations-label {
+	font-size: 1rem;
+	color: var(--ink-soft);
+	margin-bottom: 0.75rem;
+}
+.affiliations ul {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 1rem 1.5rem;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+.affiliation-link {
+	display: block;
+	background: #fff;
+	padding: 0.6rem 0.9rem;
+	border-radius: 6px;
+	border: 1px solid var(--panel-line);
+}
+.affiliation-link:hover {
+	border-color: var(--moss-deep);
+}
+.affiliation-link img {
+	display: block;
+	width: auto;
+	max-width: 100%;
+}
+/* ---------- Prices ---------- */
+.prices-table {
+	width: 100%;
+	max-width: 42rem;
+	margin-top: 2rem;
+	border-collapse: collapse;
+	font-size: 1.0625rem;
+}
+.prices-table th, .prices-table td {
+	text-align: left;
+	padding: 1rem 1rem 1rem 0;
+	border-bottom: 1px solid var(--panel-line);
+	vertical-align: baseline;
+}
+.prices-table thead th {
+	font-size: 1rem;
+	font-weight: 600;
+	color: var(--ink-soft);
+	border-bottom: 2px solid var(--moss-deep);
+}
+.prices-table tbody th {
+	font-family: 'Fraunces', Georgia, serif;
+	font-weight: 500;
+	font-size: 1.15rem;
+	color: var(--moss-deep);
+}
+.prices-table td {
+	color: var(--ink-soft);
+}
+.prices-table .price {
+	text-align: right;
+	padding-right: 0;
+	white-space: nowrap;
+	font-weight: 600;
+	color: var(--ink);
+}
+.prices-note {
+	margin-top: 1.25rem;
+	color: var(--ink-soft);
+}
+/* ---------- Qualifications ---------- */
+.quals-list {
+	list-style: none;
+	margin: 2rem 0 0;
+	padding: 0;
+	max-width: 42rem;
+	border-top: 1px solid var(--panel-line);
+}
+.quals-list li {
+	display: flex;
+	flex-direction: column;
+	gap: 0.25rem;
+	padding: 1rem 0;
+	border-bottom: 1px solid var(--panel-line);
+}
+.qual-name {
+	font-family: 'Fraunces', Georgia, serif;
+	font-size: 1.15rem;
+	color: var(--moss-deep);
+}
+.qual-body {
+	color: var(--ink-soft);
+}
+/* ---------- Footer contact ---------- */
+.footer-contact {
+	margin-top: 0.75rem;
+	color: var(--ink-soft);
+}
+/* ---------- Visit & booking ---------- */
+.visit-grid {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 2.5rem 3rem;
+	margin-top: 2rem;
+}
+
+@media (max-width: 760px) {
+.visit-grid {
+	grid-template-columns: 1fr;
+	gap: 2rem;
+}
+}
+.visit-grid h3 {
+	font-size: 1.2rem;
+	margin-bottom: 0.6rem;
+	color: var(--clay);
+}
+.visit-grid p {
+	color: var(--ink-soft);
+}
+.hours-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	color: var(--ink-soft);
+}
+.hours-list li + li {
+	margin-top: 0.4rem;
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap"> <a class="wordmark" href="#main"> <img src="images/phew260907.svg" alt="PHEW — Physical Health &amp; Emotional Wellbeing"> </a>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="#approach">Approach</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Treatments &amp; training</a></li>
+        <li><a href="#prices">Prices</a></li>
+        <li><a href="#qualifications">Qualifications</a></li>
+        <li><a href="#visit">Visit &amp; booking</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <svg class="hero-path" viewBox="0 0 300 300" aria-hidden="true" focusable="false">
+        <path d="M20 250 C 80 260, 90 180, 150 190 S 220 140, 210 80 S 150 20, 110 40" fill="none" stroke="#1f4d6e" stroke-width="2" opacity="0.3"/>
+        <circle cx="110" cy="40" r="5" fill="#2f8b41" opacity="0.6"/>
+        <circle cx="20" cy="250" r="4" fill="#1f4d6e" opacity="0.5"/>
+      </svg>
+      <p class="hero-strapline">Professional assessment. Complementary therapy. Movement. Education.</p>
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1>A considered approach to health, movement, and wellbeing.</h1>
+          <p class="lede">I am Patricia Howe, founder of PHEW — a health, movement and massage therapy practice in Exeter, built around one simple principle: search within yourself.</p>
+          <div class="cta-row"> <a class="btn btn-primary" href="tel:07930258747">Call 07930 258747 for a free 15-minute discovery call</a> <a class="btn btn-secondary" href="#services">Explore treatments</a> </div>
+        </div>
+        <div class="hero-photo"> <img src="images/pat4.jpg" alt="Portrait of Patricia Howe, founder of PHEW"> </div>
+      </div>
+    </div>
+  </section>
+  <div class="strip-banner"> <img src="images/patstrip4.jpg" alt="Four scenes from Patricia's practice"> </div>
+  <section>
+    <div class="wrap">
+      <div class="section-intro">
+        <div>
+          <h2 class="eyebrow-free-heading">More than massage. More than exercise.</h2>
+          <p class="measure">Health and wellbeing rarely fit neatly into one category. Sometimes the body needs movement. Sometimes it needs rest. Sometimes it needs hands-on therapy. Sometimes it needs a different approach altogether. My role is to listen, assess and understand the bigger picture before developing a suitable plan.</p>
+        </div>
+        <div>
+          <p class="measure">Through massage therapy, movement, exercise referral, personal training, and wellness coaching, I aim to support people as they come to understand their bodies, move better in everyday life and work towards what they want to achieve.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="approach" class="approach-band">
+    <div class="wrap">
+      <h2 class="eyebrow-free-heading">My approach</h2>
+      <div class="approach-grid">
+        <div class="approach-item">
+          <h3>Professional assessment</h3>
+          <p>A structured approach to assessment, treatment planning and record keeping, working within my professional scope, and recognising when it is right to refer you on to someone else.</p>
+        </div>
+        <div class="approach-item">
+          <h3>Complementary</h3>
+          <p>Massage and complementary therapies can be an important part of overall wellbeing. Treatments are individualised, never a one-size-fits-all routine.</p>
+        </div>
+        <div class="approach-item">
+          <h3>Movement</h3>
+          <p>The body is designed to move. Exercise referral, personal training and movement-based work improve mobility and flexibility, build strength and give you a better understanding of your own body.</p>
+        </div>
+        <div class="approach-item">
+          <h3>Education</h3>
+          <p>Understanding is empowering. I tutor massage therapy at <a href="https://www.schoolofbodywork.com">School of Bodywork</a> in Exeter, including <a href="https://www.schoolofbodywork.com/our-courses/the-functional-foot/">The Functional Foot</a> course, supporting students as they build the knowledge, skills, awareness and confidence needed to become thoughtful practitioners.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="about" aria-labelledby="story-heading">
+    <div class="wrap">
+      <h2 id="story-heading" class="eyebrow-free-heading">A lifetime of movement, challenges, and learning</h2>
+      <p class="measure">My relationship with movement began long before I ever considered it as a career. Growing up in Berkshire, I was rarely far from a sports field — athletics, football, netball, gymnastics, games with friends. In my twenties I discovered the gym, and bodybuilding became a huge part of my life for sixteen years: competition, unexpected opportunities, setbacks, and a great deal learned about the physical and psychological sides of performance.</p>
+      <p class="measure" style="margin-top:1.1em;">One highlight was becoming Ladies Heavyweight British Bodybuilding Champion for two consecutive years (EFBB, 1997 and 1998) — though the title was only one part of the journey.</p>
+      <p class="measure" style="margin-top:1.1em;">Following my competitive career, I was given the opportunity to own a gym in Exeter, and the city became my home. Running the gym gave me another perspective on health and fitness — I was surrounded by people with different bodies, abilities, motivations, and reasons for wanting to feel healthier. That experience still shapes the way I work today.</p>
+      <p class="measure" style="margin-top:2rem;">Massage therapy, exercise referral, coaching and teaching may look like different areas of work, but they are connected by the same philosophy: understand the individual, work with the person and not just the symptom, educate where possible, recognise limitations and keep learning. Making every day a school day.</p>
+      <p class="measure" style="margin-top:2.25rem;"><strong>You might come to me for:</strong></p>
+      <ul class="needs-list measure" style="margin-top:0.75rem;">
+        <li>Managing everyday aches and muscular tension</li>
+        <li>Improving mobility and movement</li>
+        <li>Developing strength and physical confidence</li>
+        <li>Supporting an active lifestyle</li>
+        <li>Returning to exercise after periods of reduced activity</li>
+        <li>Maintaining wellbeing through distinct phases of life</li>
+        <li>Support through pregnancy and the postnatal period</li>
+        <li>Receiving tailored massage therapy</li>
+        <li>Training and developing as a massage therapist</li>
+      </ul>
+      <p class="collab-note measure">I also welcome the opportunity to work collaboratively with GPs, healthcare professionals, and other referral networks, where my role can complement rather than replace medical care.</p>
+    </div>
+  </section>
+  <section id="services" aria-labelledby="services-heading">
+    <div class="wrap">
+      <h2 id="services-heading" class="eyebrow-free-heading">Ways I can help</h2>
+      <p class="measure">Every treatment starts with listening. Open whichever fits where you are right now — each is adapted to your body, your stage of life and what you would like to achieve.</p>
+      <div class="services-list">
+        <details class="service">
+          <summary aria-describedby="s1-desc"> <span class="service-heading"> <span class="service-name">Massage therapy</span> <span class="service-tag" id="s1-desc">Targeted, individualised treatment to help you move, recover and feel more comfortable in your body</span> </span> <span class="service-toggle" aria-hidden="true"></span> </summary>
+          <div class="service-body">
+            <p>Massage therapy can help with muscular tension, everyday aches and pains, reduced mobility, the physical demands of an active lifestyle, or stress. Every treatment is tailored to you, with consideration to how you feel, your lifestyle, and what you would like to take away with you from your treatment. Massage also provides relaxation, which is often overlooked when we think about self-care.</p>
+          </div>
+        </details>
+        <details class="service">
+          <summary aria-describedby="s2-desc"> <span class="service-heading"> <span class="service-name">Exercise referral &amp; personal training</span> <span class="service-tag" id="s2-desc">Training for real life and a better quality of life, not just fitness goals or events</span> </span> <span class="service-toggle" aria-hidden="true"></span> </summary>
+          <div class="service-body">
+            <p>Exercise is not only about losing weight, building muscle, or preparing for an event. Sometimes it is about becoming stronger after a period of inactivity, managing changes in your health, improving your mobility, or simply feeling more capable in everyday life. As a Level 3 Exercise Referral Programme Consultant and personal trainer, I take an individualised approach to training, working with you to understand where you are now and build a programme around your needs, abilities, and personal aims.</p>
+            <p>No judgement. No pressure to keep up. Just safe, effective, purposeful exercise designed for you.</p>
+          </div>
+        </details>
+        <details class="service">
+          <summary aria-describedby="s3-desc"> <span class="service-heading"> <span class="service-name">Prenatal &amp; postnatal fitness training and massage</span> <span class="service-tag" id="s3-desc">Specialist support for your body through pregnancy, recovery and beyond</span> </span> <span class="service-toggle" aria-hidden="true"></span> </summary>
+          <div class="service-body">
+            <p>Pregnancy and the postnatal period can bring significant physical and emotional changes. Your body needs support that adapts with you — not a generic programme, and not your usual routine carried on unchanged. Training is tailored to your ability, your stage of pregnancy or recovery, helping you maintain or regain strength, mobility and confidence while respecting the changes your body is experiencing.</p>
+            <p>Massage can also provide valuable time to relax, release muscular tension, and support your changing body.</p>
+          </div>
+        </details>
+        <details class="service">
+          <summary aria-describedby="s4-desc"> <span class="service-heading"> <span class="service-name">Oncology massage</span> <span class="service-tag" id="s4-desc">A gentle, supportive approach to massage during and after cancer treatment</span> </span> <span class="service-toggle" aria-hidden="true"></span> </summary>
+          <div class="service-body">
+            <p>Cancer and its treatment can place significant physical and emotional demands on the body. Oncology massage takes a considered, individualised approach, adapting techniques and positioning to your circumstances. The focus is on a calm and supportive treatment that prioritises comfort, relaxation, and wellbeing, considering your treatment history and current needs — allowing you time to reconnect with your body and mind.</p>
+            <p class="service-note">Oncology massage is a specialist approach, adapted to your treatment history and your needs on the day.</p>
+          </div>
+        </details>
+        <details class="service">
+          <summary aria-describedby="s5-desc"> <span class="service-heading"> <span class="service-name">Menopause fitness training</span> <span class="service-tag" id="s5-desc">Strength and movement support for a changing body</span> </span> <span class="service-toggle" aria-hidden="true"></span> </summary>
+          <div class="service-body">
+            <p>Menopause can affect far more than your hormones. Changes in strength, muscle mass, bone health, energy, sleep, and confidence can all influence how you feel in your body and how you approach exercise. Training at this stage is not about pushing harder — it is about exercising intelligently and consistently, with a programme designed around your individual needs.</p>
+            <p>Together, we can use strength and fitness training to help you maintain physical capacity, support your bone and muscle health, and feel stronger and more confident through menopause and beyond.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+  <section id="prices" aria-labelledby="prices-heading">
+    <div class="wrap">
+      <h2 id="prices-heading" class="eyebrow-free-heading">Prices</h2>
+      <table class="prices-table" aria-labelledby="prices-heading">
+        <thead>
+          <tr>
+            <th scope="col">Treatment</th>
+            <th scope="col">Length</th>
+            <th scope="col" class="price">Price</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Massage therapy</th>
+            <td>60 minutes</td>
+            <td class="price">£60</td>
+          </tr>
+          <tr>
+            <th scope="row">Massage therapy</th>
+            <td>75 minutes</td>
+            <td class="price">£75</td>
+          </tr>
+          <tr>
+            <th scope="row">Massage therapy</th>
+            <td>90 minutes</td>
+            <td class="price">£85</td>
+          </tr>
+          <tr>
+            <th scope="row">Pre-natal massage</th>
+            <td>60 minutes</td>
+            <td class="price">£60</td>
+          </tr>
+          <tr>
+            <th scope="row">Post-natal massage</th>
+            <td>60 minutes</td>
+            <td class="price">£60</td>
+          </tr>
+          <tr>
+            <th scope="row">Oncology massage</th>
+            <td>60 minutes</td>
+            <td class="price">£60</td>
+          </tr>
+          <tr>
+            <th scope="row">Menopause wellbeing package</th>
+            <td>Package</td>
+            <td class="price">Get in touch</td>
+          </tr>
+          <tr>
+            <th scope="row">Personal training</th>
+            <td>1 hour</td>
+            <td class="price">£45</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="prices-note measure">Please get in touch for personal training and massage therapy packages.</p>
+      <p class="prices-note measure">NHS discount available on massage upon proof of employment.</p>
+    </div>
+  </section>
+  <section id="qualifications" aria-labelledby="quals-heading">
+    <div class="wrap">
+      <h2 id="quals-heading" class="eyebrow-free-heading">Qualifications</h2>
+      <ul class="quals-list">
+        <li><span class="qual-name">Level 3 Exercise Referral Programme Consultant</span> <span class="qual-body">Wright Foundation CIC</span></li>
+        <li><span class="qual-name">Level 3 Personal Trainer</span> <span class="qual-body">WABBA (World Amateur Body Building Association)</span></li>
+        <li><span class="qual-name">Complete Bodyworker and Remedial Massage Therapist</span> <span class="qual-body">BCMA (British Complementary Medicine Association)</span></li>
+        <li><span class="qual-name">Level 3 Swedish Massage and Remedial Massage</span></li>
+        <li><span class="qual-name">Level 3 Pregnancy Massage</span></li>
+        <li><span class="qual-name">Level 3 Oncology Massage</span></li>
+        <li><span class="qual-name">Advanced Level 2 Pre/Post Natal Wellness Practitioner</span> <span class="qual-body">Burrell Education</span></li>
+        <li><span class="qual-name">Certified Menopause Transition Coach</span></li>
+      </ul>
+    </div>
+  </section>
+  <section id="visit" aria-labelledby="visit-heading">
+    <div class="wrap">
+      <h2 id="visit-heading" class="eyebrow-free-heading">Visit &amp; booking</h2>
+      <div class="visit-grid">
+        <div>
+          <h3>Where</h3>
+          <p>Massage and indoor personal training take place at 18 Southernhay West, Exeter, Devon EX1 1PJ, in a shared building. <a href="https://maps.app.goo.gl/pxaYxLkXJSHR2d5z9">View on Google Maps</a></p>
+          <p>Outdoor personal training takes place in one of the beautiful green spaces Exeter has to offer, with a mix of walking and running activities. In bad weather, whether to go ahead is decided between you and your trainer.</p>
+          <p>I also offer personal training sessions at Motion gym.<!-- TODO: add link to Motion gym once the web address is confirmed --></p>
+        </div>
+        <div>
+          <h3>Access and parking</h3>
+          <p>There are steps to the massage treatment room. On-street pay and display parking is available, and there are car parks within a short walking distance.</p>
+        </div>
+        <div>
+          <h3>Opening days</h3>
+          <ul class="hours-list">
+            <li>Monday, 10am – 7pm (massage)</li>
+            <li>Tuesday, 10am – 4pm (personal training)</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Booking</h3>
+          <p>Please email or call to make a booking. Cancellations made with 24 hours’ notice are free of charge.</p>
+          <p>Typically, in a first session we explore functional movements and create a plan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section aria-labelledby="philosophy-heading" class="philosophy-section">
+    <div class="philosophy-image"> <img src="images/pat3.jpg" alt="Patricia standing on a beach at sunrise, arms raised, facing the sea"> </div>
+    <div class="wrap philosophy-copy">
+      <h2 id="philosophy-heading" class="eyebrow-free-heading">Search within yourself</h2>
+      <p class="measure">For me, this is not simply a motto — it represents curiosity, self-awareness, and personal responsibility. I have spent much of my life challenging myself physically, learning through experience, and discovering that progress does not always follow a straight line. I encourage my clients and students to be curious about their own bodies, to understand their capabilities and limitations, and to recognise that sometimes the most valuable step forward begins with looking within.</p>
+      <p class="philosophy-lines"> <span>Search within yourself.</span> <span>Understand your body.</span> <span>Move with purpose.</span> <span>Continued learning.</span> </p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer" id="contact">
+  <div class="wrap">
+    <div class="footer-top">
+      <div> <img src="images/phew260907.svg" alt="PHEW — Physical Health &amp; Emotional Wellbeing" style="width:20em;height:auto;display:block;margin-bottom:0.75rem;">
+        <p class="footer-tagline">Massage therapy · Exercise referral / personal training · Wellness coaching · Massage therapy tuition</p>
+        <p class="footer-contact">18 Southernhay West, Exeter, Devon EX1 1PJ<br>Email <a href="mailto:info@phew4u.co.uk">info@phew4u.co.uk</a><br><a href="https://www.facebook.com/phewhealth">PHEW on Facebook</a><br>I aim to reply to enquiries within 24 hours.</p>
+      </div>
+      <div class="cta-row"> <a class="btn btn-primary" href="tel:07930258747">Call 07930 258747 for a free 15-minute discovery call</a> <a class="btn btn-secondary" href="#services">Explore treatments</a> <a class="btn btn-secondary" href="https://www.schoolofbodywork.com">Massage therapy tuition</a> </div>
+    </div>
+    <div class="affiliations">
+      <p class="affiliations-label" id="affiliations-label">Qualifications &amp; training</p>
+      <ul aria-labelledby="affiliations-label">
+        <li>
+          <a href="https://www.bcma.co.uk" class="affiliation-link">
+            <img src="images/bcmalogo.gif" alt="British Complementary Medicine Association" height="60">
+          </a>
+        </li>
+        <li>
+          <a href="https://www.burrelleducation.com" class="affiliation-link">
+            <img src="images/burrelllogo.gif" alt="Burrell Education" height="44">
+          </a>
+        </li>
+      </ul>
+    </div>
+    <div class="footer-crumbs"> <span>&copy; PHEW — Patricia Howe. Exeter, Devon.</span> <a href="#main">Back to top</a> </div>
+  </div>
+</footer>
+</body>
+</html>
