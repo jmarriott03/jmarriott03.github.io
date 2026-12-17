@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="description" content="Author: Jamie Marriott">
+<meta name="viewport" content="width=device-width, minimum-scale=1, initial-scale=1">
+<link rel="stylesheet" href="css2/plymouth_reset.css">
+<link rel="stylesheet" href="css2/plymouth_framework.css">
+<link rel="stylesheet" href="css2/plymouth_theme.css">
+<title>University of Plymouth</title>
+<style>
+/*
+* {
+	outline: 1px dotted red;
+	outline-offset: -1px;
+}
+*/
+.section {
+	display: flex;
+	flex-direction: column;
+	gap: 2em;
+	padding: 2em;
+@media (width <= 40em) {
+padding: 2em 1em;
+}
+}
+.group {
+	display: flex;
+	flex-direction: column;
+	gap: 1em;
+}
+.card > div {
+	display: flex;
+	flex-direction: column;
+	gap: 1em;
+}
+.card {
+	max-width: 37.5em;
+}
+.card h2, .card h3, .card p, .card img {
+	margin: 0;
+}
+.section h1, .section h2, .section h3, .section h4, .section h5, .section h6, .section p {
+	margin: 0;
+}
+hr {
+	border: none;
+	border-top: 2px solid var(--lgrey);
+	margin: 0;
+}
+.layout-67-33 {
+	display: grid;
+	grid-template-columns: 2fr 1fr;
+	gap: 2em;
+@media (width <= 60em) {
+grid-template-columns: 1fr 1fr;
+}
+@media (width <= 40em) {
+grid-template-columns: 1fr;
+}
+}
+.event-list {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	gap: 0;
+}
+.event-list li {
+	border-bottom: 2px solid var(--lgrey);
+	padding-bottom: 1em;
+}
+.event-list li:last-child {
+	border-bottom: none;
+	padding-bottom: 0;
+}
+.logo {
+	height: 2em;
+	vertical-align: middle;
+}
+figcaption {
+	position: absolute;
+	bottom: 1em;
+	left: 1em;
+	background-color: rgba(0, 0, 0, 0.7);
+	color: var(--white);
+	padding: 0.5em;
+	font-size: 0.75em;
+	max-width: calc(100% - 2em);
+}
+figcaption a {
+	color: var(--white);
+	text-decoration: underline;
+}
+figure {
+	height: 100%;
+	width: 100%;
+	margin: 0;
+	position: relative;
+}
+.icon-big-20 {
+	font-size: 20em;
+}
+.grid-columns-4 {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+> * {
+min-width: 0;
+}
+
+@media (max-width: 60em) {
+grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (max-width: 40em) {
+grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+}
+</style>
+</head>
+<body data-theme="mono">
+<main>
+  <div class="w-80 section">
+    <div class="group">
+      <h1>accreditation3</h1>
+      <h2>4 column, rounded-0-5 p-1 stroke left aligned</h2>
+    </div>
+    <div class="grid-columns grid-columns-4 gap-1">
+      <div class="rounded-0-5 p-1 stroke group bg-color"> <img src="images/640x320social1.png" width="640" height="320" alt="" class="img-responsive">
+        <h3><a href="#">TEF gold across all three categories</a></h3>
+        <p>Teaching Excellence Framework 2023</p>
+      </div>
+      <div class="rounded-0-5 p-1 stroke group bg-color"> <img src="images/640x320social2.png" width="1280" height="720" alt="" class="img-responsive">
+        <h3><a href="#">High rate of graduate employment</a></h3>
+        <p>94% of our graduates are working or studying 15 months after graduating</p>
+      </div>
+      <div class="rounded-0-5 p-1 stroke group bg-color"> <img src="images/640x320social3.png" width="1280" height="720" alt="" class="img-responsive">
+        <h3><a href="#">Second carbon-neutral university in the UK Verified to PAS 2060 standard (2023)</a></h3>
+        <p>Verified to PAS 2060 standard (2033)</p>
+      </div>
+      <div class="rounded-0-5 p-1 stroke group bg-color"> <img src="images/640x320social4.png" width="1280" height="720" alt="" class="img-responsive">
+        <h3><a href="#">One of the UK's most affordable cities for students</a></h3>
+        <p>Living costs in Plymouth are 51% lower than London and 31% lower than Bristol</p>
+      </div>
+      <div class="rounded-0-5 p-1 stroke group bg-color"> <img src="images/640x320social5.png" width="1280" height="720" alt="" class="img-responsive">
+        <h3><a href="#">A top city to live and work</a></h3>
+        <p>PwC Good Growth for Cities Report 2025</p>
+      </div>
+    </div>
+    <hr>
+    <h2>4 column, rounded-0-5 p-1 stroke centered</h2>
+    <div class="grid-columns grid-columns-4 gap-1 text-center">
+      <div class="rounded-0-5 p-1 stroke group bg-color"> <img src="images/640x320social1.png" width="640" height="320" alt="" class="img-responsive">
+        <h3><a href="#">TEF gold across all three categories</a></h3>
+        <p>Teaching Excellence Framework 2023</p>
+      </div>
+      <div class="rounded-0-5 p-1 stroke group bg-color"> <img src="images/640x320social2.png" width="1280" height="720" alt="" class="img-responsive">
+        <h3><a href="#">High rate of graduate employment</a></h3>
+        <p>94% of our graduates are working or studying 15 months after graduating</p>
+      </div>
+      <div class="rounded-0-5 p-1 stroke group bg-color"> <img src="images/640x320social3.png" width="1280" height="720" alt="" class="img-responsive">
+        <h3><a href="#">Second carbon-neutral university in the UK Verified to PAS 2060 standard (2023)</a></h3>
+        <p>Verified to PAS 2060 standard (2033)</p>
+      </div>
+      <div class="rounded-0-5 p-1 stroke group bg-color"> <img src="images/640x320social4.png" width="1280" height="720" alt="" class="img-responsive">
+        <h3><a href="#">One of the UK's most affordable cities for students</a></h3>
+        <p>Living costs in Plymouth are 51% lower than London and 31% lower than Bristol</p>
+      </div>
+      <div class="rounded-0-5 p-1 stroke group bg-color"> <img src="images/640x320social5.png" width="1280" height="720" alt="" class="img-responsive">
+        <h3><a href="#">A top city to live and work</a></h3>
+        <p>PwC Good Growth for Cities Report 2025</p>
+      </div>
+    </div>
+    <hr>
+    <h2>4 column left aligned</h2>
+    <div class="grid-columns grid-columns-4 gap-1">
+      <div class="group bg-color"> <img src="images/640x320social1.png" width="640" height="320" alt="" class="img-responsive">
+        <h3><a href="#">TEF gold across all three categories</a></h3>
+        <p>Teaching Excellence Framework 2023</p>
+      </div>
+      <div class="group bg-color"> <img src="images/640x320social2.png" width="1280" height="720" alt="" class="img-responsive">
+        <h3><a href="#">High rate of graduate employment</a></h3>
+        <p>94% of our graduates are working or studying 15 months after graduating</p>
+      </div>
+      <div class="group bg-color"> <img src="images/640x320social3.png" width="1280" height="720" alt="" class="img-responsive">
+        <h3><a href="#">Second carbon-neutral university in the UK Verified to PAS 2060 standard (2023)</a></h3>
+        <p>Verified to PAS 2060 standard (2033)</p>
+      </div>
+      <div class="group bg-color"> <img src="images/640x320social4.png" width="1280" height="720" alt="" class="img-responsive">
+        <h3><a href="#">One of the UK's most affordable cities for students</a></h3>
+        <p>Living costs in Plymouth are 51% lower than London and 31% lower than Bristol</p>
+      </div>
+      <div class="group bg-color"> <img src="images/640x320social5.png" width="1280" height="720" alt="" class="img-responsive">
+        <h3><a href="#">A top city to live and work</a></h3>
+        <p>PwC Good Growth for Cities Report 2025</p>
+      </div>
+    </div>
+    <hr>
+    <h2>4 column centered</h2>
+    <div class="grid-columns grid-columns-4 gap-1 text-center">
+      <div class="group bg-color"> <img src="images/640x320social1.png" width="640" height="320" alt="" class="img-responsive">
+        <h3><a href="#">TEF gold across all three categories</a></h3>
+        <p>Teaching Excellence Framework 2023</p>
+      </div>
+      <div class="group bg-color"> <img src="images/640x320social2.png" width="1280" height="720" alt="" class="img-responsive">
+        <h3><a href="#">High rate of graduate employment</a></h3>
+        <p>94% of our graduates are working or studying 15 months after graduating</p>
+      </div>
+      <div class="group bg-color"> <img src="images/640x320social3.png" width="1280" height="720" alt="" class="img-responsive">
+        <h3><a href="#">Second carbon-neutral university in the UK Verified to PAS 2060 standard (2023)</a></h3>
+        <p>Verified to PAS 2060 standard (2033)</p>
+      </div>
+      <div class="group bg-color"> <img src="images/640x320social4.png" width="1280" height="720" alt="" class="img-responsive">
+        <h3><a href="#">One of the UK's most affordable cities for students</a></h3>
+        <p>Living costs in Plymouth are 51% lower than London and 31% lower than Bristol</p>
+      </div>
+      <div class="group bg-color"> <img src="images/640x320social5.png" width="1280" height="720" alt="" class="img-responsive">
+        <h3><a href="#">A top city to live and work</a></h3>
+        <p>PwC Good Growth for Cities Report 2025</p>
+      </div>
+    </div>
+  </div>
+</main>
+</body>
+</html>
