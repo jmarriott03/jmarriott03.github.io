@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="description" content="Author: Jamie Marriott">
+<meta name="viewport" content="width=device-width, minimum-scale=1, initial-scale=1">
+<link rel="stylesheet" href="css2/plymouth_reset.css">
+<link rel="stylesheet" href="css2/plymouth_framework.css">
+<link rel="stylesheet" href="css2/plymouth_theme.css">
+<title>University of Plymouth</title>
+<style>
+/*
+* {
+	outline: 1px dotted red;
+	outline-offset: -1px;
+}
+*/
+.section {
+	display: flex;
+	flex-direction: column;
+	gap: 2em;
+	padding: 2em;
+@media (width <= 40em) {
+padding: 2em 1em;
+}
+}
+.group {
+	display: flex;
+	flex-direction: column;
+	gap: 1em;
+}
+.card > div {
+	display: flex;
+	flex-direction: column;
+	gap: 1em;
+}
+.card {
+	max-width: 37.5em;
+}
+.card h2, .card h3, .card p, .card img {
+	margin: 0;
+}
+.section h1, .section h2, .section h3, .section h4, .section h5, .section h6, .section p {
+	margin: 0;
+}
+hr {
+	border: none;
+	border-top: 2px solid var(--lgrey);
+	margin: 0;
+}
+.layout-67-33 {
+	display: grid;
+	grid-template-columns: 2fr 1fr;
+	gap: 2em;
+@media (width <= 60em) {
+grid-template-columns: 1fr 1fr;
+}
+@media (width <= 40em) {
+grid-template-columns: 1fr;
+}
+}
+.event-list {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	gap: 0;
+}
+.event-list li {
+	border-bottom: 2px solid var(--lgrey);
+	padding-bottom: 1em;
+}
+.event-list li:last-child {
+	border-bottom: none;
+	padding-bottom: 0;
+}
+.logo {
+	height: 2em;
+	vertical-align: middle;
+}
+figcaption {
+	position: absolute;
+	bottom: 1em;
+	left: 1em;
+	background-color: rgba(0, 0, 0, 0.7);
+	color: var(--white);
+	padding: 0.5em;
+	font-size: 0.75em;
+	max-width: calc(100% - 2em);
+}
+figcaption a {
+	color: var(--white);
+	text-decoration: underline;
+}
+figure {
+	height: 100%;
+	width: 100%;
+	margin: 0;
+	position: relative;
+}
+.staff img {
+	width: 9em;
+	height: 9em;
+	border-radius: 50%;
+	object-fit: cover;
+}
+</style>
+</head>
+<body data-theme="mono">
+<main>
+  <div class="w-80 section">
+    <div class="group">
+      <h1>staffprofile20</h1>
+    </div>
+    <div><a href="#">Home</a> <span class="iconfont" aria-hidden="true">N</span> <a href="#">Staff</a> <span class="iconfont" aria-hidden="true">N</span> <strong>Sian Rees</strong></div>
+    <div class="grid-columns grid-columns-67-33 gap-2">
+      <div class="group">
+        <p>Academic profile</p>
+        <h2 class="largetext2">Professor Sian Rees</h2>
+        <h3>Associate Head of School - Research</h3>
+        <p>School of Biological and Marine Sciences (Faculty of Science and Engineering)</p>
+        <div class="flex flex-wrap gap-1">
+          <button class="btn btn-primary">View research profile</button>
+        </div>
+        <h3>Profile</h3>
+        <p>I am a marine scientist working in marine conservation, marine management and policy. I have a strong record of achievement in social and economic research methods to define the marine social-ecological system at a variety of scales. To extend the impact of my research I work closely with statutory nature conservation agencies, NGOs, government departments and international organisations.</p>
+      </div>
+      <div class="group">
+        <div class="staff"><img alt="" src="images/profile02.jpg" width="144" height="144"></div>
+        <h3>Contact Sian</h3>
+        <p><a href="#">sian.rees@plymouth.ac.uk</a></p>
+        <p><a href="#">+44 1752 584732</a></p>
+        <p>Room B431, Portland Square, Drake Circus, Plymouth, PL4 8AA</p>
+      </div>
+    </div>
+  </div>
+</main>
+</body>
+</html>
